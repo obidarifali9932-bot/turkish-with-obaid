@@ -1,4 +1,8 @@
-# تشغيل «تعلم التركية مع عبيد» مجاناً للجميع
+# تعلم التركية مع عبيد
+
+رابط التطبيق: https://obidarifali9932-bot.github.io/turkish-with-obaid/
+
+# تشغيل الذكاء مجاناً للجميع
 
 ## 1) مفتاح Gemini (مجاني)
 1. افتح aistudio.google.com وسجّل بحساب Google.
@@ -11,7 +15,7 @@
 3. اضغط **Edit code**، احذف الكود الموجود، والصق محتوى ملف `worker/worker.js` كاملاً، ثم **Deploy**.
 4. ارجع للـ Worker ← **Settings** ← **Variables and Secrets** ← **Add**:
    - النوع **Secret**، الاسم `GEMINI_KEY`، القيمة: مفتاحك.
-   - النوع **Text**، الاسم `ALLOWED_ORIGIN`، القيمة: رابط التطبيق من الخطوة 3 (مثل `https://turkish-obaid.pages.dev`) بدون / في الآخر. لين ما يجهز الرابط اكتب `*` مؤقتاً.
+   - النوع **Text**، الاسم `ALLOWED_ORIGIN`، القيمة: رابط التطبيق من الخطوة 3 (هنا: `https://obidarifali9932-bot.github.io`) بدون / في الآخر. لين ما يجهز الرابط اكتب `*` مؤقتاً.
 5. انسخ رابط الـ Worker (ينتهي بـ `.workers.dev`). افتحه في المتصفح: لازم يظهر `"key":true`.
 
 ## 3) رفع التطبيق (Cloudflare Pages مجاناً)
