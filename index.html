@@ -1296,11 +1296,12 @@ function localLesson(topic){
 /* ---------- راسل المبرمج ---------- */
 const GHR='https://github.com/obidarifali9932-bot/turkish-with-obaid';
 const CT={k:'اقتراح',t:''};
+const DEVMAIL=(window.OBAID_CONTACT||'obaid.dev77@gmail.com').trim();
 function ctURL(how){const sub='تعلم التركية مع عبيد · '+CT.k+(st.name?' · من '+st.name:'');const body=CT.t.trim()+'\n\n—\nالمستوى: '+LN[st.lv]+' · '+td();
-  if(how==='mail')return 'mailto:'+encodeURIComponent(window.OBAID_CONTACT)+'?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
+  if(how==='mail')return 'mailto:'+encodeURIComponent(DEVMAIL)+'?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
   if(how==='wa')return 'https://wa.me/'+String(window.OBAID_WA).replace(/\D/g,'')+'?text='+encodeURIComponent(sub+'\n'+body);
   return GHR+'/issues/new?title='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body)}
-function vContact(){const em=!!window.OBAID_CONTACT,wa=!!window.OBAID_WA,ok=CT.t.trim().length>=3;
+function vContact(){const em=!!DEVMAIL,wa=!!window.OBAID_WA,ok=CT.t.trim().length>=3;
   M.innerHTML=`<h2>راسل المبرمج</h2><p class="lead">عندك اقتراح، أو لقيت خطأ في ترجمة أو نطق، أو تبي قسم جديد؟ اكتب لنا وبنقرأ رسالتك.</p>
   <div style="padding:16px;border:1px solid var(--line);border-radius:18px;background:var(--card);margin-top:8px"><div class="acts" role="group" aria-label="نوع الرسالة" style="margin-bottom:12px">${['اقتراح','خطأ في الترجمة أو النطق','مشكلة في التطبيق','شكر'].map(k=>`<button data-a="ctk" data-v="${k}" aria-pressed="${CT.k===k}" class="btn ${CT.k===k?'pri':''}" style="min-height:40px;padding:6px 14px">${k}</button>`).join('')}</div>
   <label for="ctt" style="display:block;font-weight:700;margin-bottom:6px">رسالتك</label><textarea id="ctt" rows="5" maxlength="1500" style="width:100%;box-sizing:border-box;font:inherit;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--sf);color:inherit" placeholder="مثلاً: نطق كلمة … غير صحيح، والصحيح …">${esc(CT.t)}</textarea>
