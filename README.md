@@ -30,3 +30,23 @@
 - إذا خلص الحد اليومي المجاني، يرجع التطبيق للمكتبة الجاهزة تلقائياً ويشتغل عادي.
 - كل مستخدم محدود بـ 15 طلب ذكاء بالدقيقة لحماية حصتك.
 - التقدّم يتحفظ في جهاز كل مستخدم.
+
+## 4) حسابات المتعلمين بالإيميل (Firebase مجاناً)
+عشان كل متعلم يسجّل بإيميله ويرجع لتقدّمه من أي جهاز:
+1. افتح console.firebase.google.com (سجّل بإيميل البرمجة) ← **Create a project** ← سمّه `turkish-obaid` ← عطّل Google Analytics ← **Create**.
+2. من القائمة: **Build** ← **Authentication** ← **Get started** ← اختر **Email/Password** ← فعّل أول خيار ← **Save**.
+3. في **Authentication** ← **Settings** ← **Authorized domains** ← **Add domain** ← اكتب `obidarifali9932-bot.github.io`.
+4. **Build** ← **Firestore Database** ← **Create database** ← اختر أقرب موقع (مثل `eur3`) ← **Start in production mode**.
+5. في Firestore ← تبويب **Rules** ← احذف الموجود والصق هذا ← **Publish**:
+```
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+  }
+}
+```
+6. ارجع للصفحة الرئيسية للمشروع ← اضغط أيقونة الويب `</>` ← سمّه `web` ← **Register app**.
+7. بيطلع لك كود فيه `const firebaseConfig = { apiKey: ..., authDomain: ..., projectId: ..., ... }` ← انسخه وأرسله (هذا مو سرّي، عادي يكون في التطبيق).

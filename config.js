@@ -4,3 +4,5 @@ window.OBAID_AI = "";
 // للتواصل: إيميل المبرمج أو رقم واتساب (اختياري)
 window.OBAID_CONTACT = "obaid.dev77@gmail.com";
 window.OBAID_WA = "";
+// حسابات المتعلمين (Firebase): الصق هنا إعدادات مشروعك، واتركه null لتعمل بالاسم فقط
+window.OBAID_FB = null;

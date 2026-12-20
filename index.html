@@ -947,7 +947,7 @@ function vHome(){
   const lw=words.filter(o=>o.l===st.lv),lk=lw.filter(o=>st.k[o.id]).length,x=st.days[td()]||0,earned=BG.filter(b=>st.b[b[0]]);
   const lp=phr.filter(o=>o.l===st.lv).length,ld=D.filter(d=>gl(d)===st.lv).length;
   const LKD=!unl(st.lv);
-  M.innerHTML=fdBanner()+`<section class="hero"><div><div class="hi tr" lang="tr">Merhaba, <bdi>${esc(st.name)}</bdi>!</div><div style="opacity:.85;margin-top:4px">مرحباً يا ${esc(st.name)} · <button class="lnk" data-a="rename">ليس اسمك؟</button></div><p>أنت في المستوى ${LN[st.lv]} (${CE[st.lv]}). ${x>=GOAL?'أنجزت هدف اليوم، أحسنت!':`باقٍ ${GOAL-x} نقطة لهدف اليوم.`}</p><div class="ctl">${LKD?`<button class="btn lt" data-v2="basics">${I.abc}تابع الأساسيات</button>`:due().length?`<button class="btn lt" data-v2="review">${I.rev}راجع ${due().length} كلمة</button>`:`<button class="btn lt" data-v2="cards">${I.cards}تابع البطاقات</button>`}<button class="btn gh" data-v2="ai">${I.ai}تحدّث مع الذكاء</button></div></div>
+  M.innerHTML=fdBanner()+`<section class="hero"><div><div class="hi tr" lang="tr">Merhaba, <bdi>${esc(st.name)}</bdi>!</div><div style="opacity:.85;margin-top:4px">مرحباً يا ${esc(st.name)} · ${ACC.user?`<button class="lnk" data-a="logout">تسجيل خروج</button>`:`<button class="lnk" data-a="rename">ليس اسمك؟</button>`}</div><p>أنت في المستوى ${LN[st.lv]} (${CE[st.lv]}). ${x>=GOAL?'أنجزت هدف اليوم، أحسنت!':`باقٍ ${GOAL-x} نقطة لهدف اليوم.`}</p><div class="ctl">${LKD?`<button class="btn lt" data-v2="basics">${I.abc}تابع الأساسيات</button>`:due().length?`<button class="btn lt" data-v2="review">${I.rev}راجع ${due().length} كلمة</button>`:`<button class="btn lt" data-v2="cards">${I.cards}تابع البطاقات</button>`}<button class="btn gh" data-v2="ai">${I.ai}تحدّث مع الذكاء</button></div></div>
   <div class="rings"><div class="ring">${ring(lk,lw.length,128,'#e6b84a',Math.round(lw.length?lk/lw.length*100:0)+'%','إتقان المستوى')}</div><div class="ring">${ring(x,GOAL,128,'#ffffff',x+'/'+GOAL,'هدف اليوم')}</div></div></section>
   ${tileGroups([['basics','الأساسيات أولاً',fdSub(),'abc'],['review','المراجعة الذكية',due().length?`${due().length} مستحقة اليوم`:'لا مراجعة الآن','rev'],['cards','البطاقات',`${lk} من ${lw.length} كلمة`,'cards'],['build','رتّب الجملة','لعبة بناء الجمل','puzzle'],['pron','تدريب النطق','تكلّم واحصل على تقييم','mic'],['story','قصة اليوم',st.story&&st.story.d===td()&&st.story.lv===st.lv?(st.story.done?'أنهيت قصة اليوم':'قصتك جاهزة'):'قصة جديدة بمستواك كل يوم','bookO'],['listen','اسمع واكتب','إملاء: اسمع الجملة واكتبها','ear'],['lesson','دروسي الخاصة',st.cl.length?`${st.cl.length} درس`:'اصنع درساً لمجالك','wand'],['phrases','العبارات',`${lp} عبارة جاهزة`,'chat'],['talk','المحادثات',`${ld} محادثات للاستماع`,'talk'],['ai','محادثة ذكية','تحدّث وصحّح أخطاءك','ai'],['quiz','الاختبارات',st.cert[st.lv]?'اجتزت هذا المستوى':'اختبار سريع واختبار اجتياز','check'],['guide','القواعد والحروف',`قواعد ${LN[st.lv]}`,'book'],['saved','محفوظاتي',`${Object.keys(st.s).filter(k=>byId[k]).length} عنصر`,'star'],['awards','الإنجازات',`${earned.length} من ${BG.length} وسام`,'trophy']])}
   <h3>مواقف ومواضيع</h3><p class="lead" style="margin-top:-6px">عبارات وكلمات ومحادثات جاهزة لأهم مواقف الحياة في تركيا، والأمثال ولغة الأخبار.</p><div class="tiles">${[['المواصلات','المواصلات العامة',1,'المترو والحافلات وبطاقة المواصلات','bus'],['الطبيب والصيدلية','عند الطبيب والصيدلية',1,'الألم والدواء والطوارئ','heart'],['العمل','في مكان العمل',2,'الدوام والإجازة والراتب والتأمين','work'],['السكن','مع صاحب البيت والجيران',2,'الإيجار والأعطال والجيران','home'],['البنك','في البنك',2,'فتح حساب، تحويل، صرف عملة','bank'],['المعاملات الحكومية','المعاملات الحكومية',2,'الإقامة والنفوس والرسوم','doc'],['التسوّق والتوصيل','التسوّق الإلكتروني والتوصيل',2,'طلب الأكل، تتبّع الشحنة، المندوب','bag'],['الأمثال والتعابير','الأمثال والتعابير',3,'أمثال تركية وما يقابلها بالعربي','quote'],['لغة الأخبار','لغة الأخبار',3,'العناوين والتصريحات والعاجل','news']].map(t=>`<button class="tile" data-a="topic" data-c="${t[1]}" data-lv="${t[2]}"><span class="ic">${I[t[4]]}</span><span><b>${t[0]}</b><small>${t[3]} · ${LN[t[2]]}</small></span></button>`).join('')}</div>
@@ -1507,11 +1507,65 @@ function fNext(){const q=FU.q.shift(),u=FU.u;if(FU.pick!==q.a&&u.k!=='test'){con
 
 /* ---------- الدخول بالاسم ---------- */
 let onbHi='';
-function vOnb(){document.body.classList.add('onb');
+function vOnb(){document.body.classList.add('onb');if(ACC.need()){ACC.draw();return}
   if(onbHi){M.innerHTML=`<div class="onbx"><img class="lg" src="icon.png" alt=""><div class="hello tr" lang="tr">Merhaba, <bdi>${esc(onbHi)}</bdi>!</div><p style="font-size:20px;margin:0">مرحباً يا ${esc(onbHi)}</p><p class="lead" style="margin-top:8px"><span class="tr" lang="tr">Hoş geldin!</span> = أهلاً بك. معك «عبيد» مساعدك في الزاوية، اسأله أي شيء.</p><button class="btn pri" data-a="onbgo" style="width:100%;margin-top:10px">يلا نبدأ</button></div>`;return}
   M.innerHTML=`<div class="onbx"><img class="lg" src="icon.png" alt=""><h1>${'تعلم التركية مع عبيد'}</h1><p class="lead">من الحروف إلى المحادثة، بالعربي وبسرعة.</p><form id="onf"><label for="onn" style="font-weight:600">اكتب اسمك للدخول</label><input type="text" id="onn" maxlength="30" autocomplete="nickname" placeholder="مثلاً: عبيد" required><button class="btn pri">${I.send}ادخل</button></form></div>`;
   setTimeout(()=>{const i=document.getElementById('onn');if(i)i.focus()},50)}
 function onbDone(n){n=n.replace(/\s+/g,' ').trim().slice(0,30);if(!n)return;st.name=n;save();onbHi=n;say('Merhaba '+n);vOnb()}
+
+
+/* ---------- حساب المتعلم بالإيميل (نسخة الويب، Firebase) ---------- */
+const UIDK='trk-ar-uid';
+const ACC={on:!!(window.OBAID_FB&&window.OBAID_FB.apiKey),ready:false,user:null,mode:'login',err:'',msg:'',busy:false,em:'',auth:null,fs:null,newName:'',
+  need(){return this.on&&!this.user},
+  draw(){const m=this.mode,hd=`<img class="lg" src="icon.png" alt=""><h1>تعلم التركية مع عبيد</h1>`;
+    if(!this.ready){M.innerHTML=`<div class="onbx">${hd}<p class="lead">لحظة…</p></div>`;return}
+    M.innerHTML=`<div class="onbx">${hd}<p class="lead">${m==='signup'?'سوّ حسابك بالإيميل، وتقدّمك يتحفظ وترجع له من أي جهاز.':m==='reset'?'اكتب إيميلك، ونرسل لك رابط تغيّر فيه كلمة المرور.':'سجّل دخولك بالإيميل، وتقدّمك محفوظ على أي جهاز.'}</p>
+    <form id="accf" novalidate>${m==='signup'?`<label for="acn" style="font-weight:600">اسمك</label><input type="text" id="acn" maxlength="30" autocomplete="nickname" placeholder="مثلاً: عبيد" value="${esc(this.nm||st.name||'')}">`:''}
+    <label for="ace" style="font-weight:600">الإيميل</label><input type="email" id="ace" dir="ltr" autocomplete="email" inputmode="email" placeholder="name@gmail.com" value="${esc(this.em)}">
+    ${m!=='reset'?`<label for="acp" style="font-weight:600">كلمة المرور</label><input type="password" id="acp" dir="ltr" autocomplete="${m==='signup'?'new-password':'current-password'}" placeholder="${m==='signup'?'6 أحرف أو أكثر':''}">`:''}
+    ${this.err?`<p class="err" role="alert" style="justify-self:stretch;text-align:center;margin:0">${esc(this.err)}</p>`:''}${this.msg?`<p role="status" style="color:var(--tq);text-align:center;margin:0">${esc(this.msg)}</p>`:''}
+    <button class="btn pri" ${this.busy?'disabled':''}>${this.busy?'لحظة…':m==='signup'?'سوّ الحساب':m==='reset'?'أرسل الرابط':'دخول'}</button></form>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:16px">${m==='login'?`<button class="lnk" data-acc="signup" style="font-size:16px">ما عندك حساب؟ <b>سوّ حساب جديد</b></button><button class="lnk" data-acc="reset">نسيت كلمة المرور؟</button>`:`<button class="lnk" data-acc="login" style="font-size:16px">عندك حساب؟ <b>سجّل دخول</b></button>`}</div></div>`},
+  er(c){return({'auth/invalid-email':'الإيميل مكتوب غلط.','auth/user-not-found':'ما لقينا حساب بهذا الإيميل. سوّ حساب جديد.','auth/wrong-password':'كلمة المرور غلط.','auth/invalid-credential':'الإيميل أو كلمة المرور غلط.','auth/invalid-login-credentials':'الإيميل أو كلمة المرور غلط.','auth/email-already-in-use':'هذا الإيميل عنده حساب. سجّل دخول بدل ما تسوي حساب.','auth/weak-password':'كلمة المرور ضعيفة، خلها 6 أحرف أو أكثر.','auth/too-many-requests':'محاولات كثيرة. انتظر شوي وجرّب مرة ثانية.','auth/network-request-failed':'ما فيه اتصال بالإنترنت.'})[c]||'صار خطأ، جرّب مرة ثانية.'},
+  async submit(){const g=id=>{const e=document.getElementById(id);return e?e.value:''};const em=g('ace').trim(),pw=g('acp'),nm=g('acn').replace(/\s+/g,' ').trim().slice(0,30);
+    this.em=em;this.nm=nm;this.err='';this.msg='';
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em))this.err='اكتب إيميل صحيح.';
+    else if(this.mode==='signup'&&!nm)this.err='اكتب اسمك.';
+    else if(this.mode!=='reset'&&pw.length<6)this.err='كلمة المرور لازم تكون 6 أحرف أو أكثر.';
+    if(this.err)return this.draw();
+    this.busy=true;this.draw();
+    try{if(this.mode==='reset'){await this.auth.sendPasswordResetEmail(em);this.msg='أرسلنا رابط على إيميلك (شيّك على البريد المزعج بعد). غيّر كلمة المرور وبعدها سجّل دخول.';this.mode='login'}
+      else if(this.mode==='signup'){this.newName=nm;const c=await this.auth.createUserWithEmailAndPassword(em,pw);try{await c.user.updateProfile({displayName:nm})}catch(e){}}
+      else await this.auth.signInWithEmailAndPassword(em,pw)}
+    catch(e){this.err=this.er(e&&e.code);this.newName=''}
+    this.busy=false;if(!this.user)this.draw()},
+  async state(u){this.ready=true;this.user=u||null;
+    if(u){const ref=this.fs.collection('users').doc(u.uid),was=localStorage.getItem(UIDK);let r=null;
+      try{const sn=await ref.get();if(sn.exists)r=sn.data()}catch(e){}
+      quiet=true;
+      if(was&&was!==u.uid)st=r?norm(JSON.parse(r.j)):norm({});          // حساب آخر على نفس الجهاز
+      else if(r&&(+r.t||0)>st.t){try{st=norm(JSON.parse(r.j))}catch(e){}}
+      migrate();quiet=false;
+      try{localStorage.setItem(UIDK,u.uid)}catch(e){}
+      const nn=this.newName;this.newName='';
+      if(nn)st.name=nn;if(!st.name)st.name=(u.displayName||u.email.split('@')[0]).slice(0,30);
+      DB={set:o=>ref.set(o)};save();push();
+      if(nn){onbHi=st.name;say('Merhaba '+st.name)}
+      this.mode='login';this.err='';this.msg='';
+    }else DB=null;
+    show(V[view]?view:'home',true)},
+  async out(){if(!this.auth)return;try{await push()}catch(e){}
+    st=norm({});try{localStorage.removeItem(KEY);localStorage.removeItem(UIDK)}catch(e){}onbHi='';this.em='';
+    try{await this.auth.signOut()}catch(e){}}
+};
+if(ACC.on){const B='https://www.gstatic.com/firebasejs/10.14.1/firebase-',ld=n=>new Promise((ok,no)=>{const e=document.createElement('script');e.src=B+n+'-compat.js';e.onload=ok;e.onerror=no;document.head.appendChild(e)});
+  const off=()=>{if(ACC.ready)return;ACC.on=false;show(V[view]?view:'home',true)};
+  ld('app').then(()=>Promise.all([ld('auth'),ld('firestore')])).then(()=>{firebase.initializeApp(window.OBAID_FB);ACC.auth=firebase.auth();ACC.fs=firebase.firestore();ACC.auth.onAuthStateChanged(u=>ACC.state(u))}).catch(off);
+  setTimeout(off,20000);
+  M.addEventListener('submit',e=>{if(e.target.id==='accf'){e.preventDefault();ACC.submit()}});
+  M.addEventListener('click',e=>{const b=e.target.closest('[data-acc]');if(!b)return;ACC.mode=b.dataset.acc;ACC.err='';ACC.msg='';ACC.draw();const i=document.getElementById(ACC.mode==='signup'?'acn':'ace');if(i)i.focus()});
+}
 
 /* ---------- عبيد المساعد ---------- */
 const BF=document.getElementById('bfab'),BU=document.getElementById('bud'),BUB=document.getElementById('budb');
@@ -1549,7 +1603,7 @@ BU.addEventListener('submit',e=>{e.preventDefault();const i=document.getElementB
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!BU.hidden){e.preventDefault();closeBud(1)}});
 const V={basics:vBasics,story:vStory,listen:vListen,pron:vPron,review:vReview,build:vBuild,lesson:vLesson,home:vHome,cards:vCards,phrases:vPhrases,talk:vTalk,ai:vAI,quiz:vQuiz,awards:vAwards,saved:vSaved,guide:vGuide,contact:vContact};
 let view='home';
-function show(v,keep){if(!V[v])v='home';closeEx(true);closeMore();closeBud();if(v!==view&&DI&&DI.active())DI.stop().catch(()=>{});if(v!==view||!keep)hush();if(v!=='basics'||!keep&&view!=='basics')FU=null;view=v;document.querySelectorAll('#nav button').forEach(b=>b.toggleAttribute('aria-current',b.dataset.v===v)&&b.setAttribute('aria-current','page'));const pv=M.dataset.v;M.dataset.v=v;if(!st.name||onbHi){vOnb();BF.hidden=true;return}document.body.classList.remove('onb');BF.hidden=false;document.body.classList.toggle('noBud',v==='ai');(LOCKV.has(v)&&!unl(st.lv)?vLock:V[v])();if(pv!==v){M.classList.remove('vin');void M.offsetWidth;M.classList.add('vin')}const mb=document.querySelector('#nav .more');if(mb)mb.classList.toggle('on',!['home','basics','cards','review','ai'].includes(v));try{if(location.hash.slice(1)!==v)history.replaceState(null,'','#'+v)}catch(e){}}
+function show(v,keep){if(!V[v])v='home';closeEx(true);closeMore();closeBud();if(v!==view&&DI&&DI.active())DI.stop().catch(()=>{});if(v!==view||!keep)hush();if(v!=='basics'||!keep&&view!=='basics')FU=null;view=v;document.querySelectorAll('#nav button').forEach(b=>b.toggleAttribute('aria-current',b.dataset.v===v)&&b.setAttribute('aria-current','page'));const pv=M.dataset.v;M.dataset.v=v;if(!st.name||onbHi||ACC.need()){vOnb();BF.hidden=true;return}document.body.classList.remove('onb');BF.hidden=false;document.body.classList.toggle('noBud',v==='ai');(LOCKV.has(v)&&!unl(st.lv)?vLock:V[v])();if(pv!==v){M.classList.remove('vin');void M.offsetWidth;M.classList.add('vin')}const mb=document.querySelector('#nav .more');if(mb)mb.classList.toggle('on',!['home','basics','cards','review','ai'].includes(v));try{if(location.hash.slice(1)!==v)history.replaceState(null,'','#'+v)}catch(e){}}
 document.getElementById('nav').addEventListener('click',e=>{if(e.target.closest('[data-more]')){openMore();return}const b=e.target.closest('[data-v]');if(b){show(b.dataset.v);window.scrollTo({top:0})}});
 document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('[data-lv]');if(!b||+b.dataset.lv===st.lv)return;st.lv=+b.dataset.lv;cc='الكل';pc='الكل';di=0;rev=false;if(qz)qz.done=true;if(ac.m.length){ac.m=[];ac.err=''}save();show(view)});
 M.addEventListener('mousedown',e=>{if(e.target.closest('[data-a=lk]'))e.preventDefault()});
@@ -1562,6 +1616,7 @@ M.addEventListener('click',e=>{
   if(a==='say'){e.stopPropagation();hush();say(b.dataset.t);return}
   if(a==='star'){e.stopPropagation();const id=b.dataset.id;if(st.s[id])delete st.s[id];else st.s[id]=1;save();b.classList.toggle('on',!!st.s[id]);b.setAttribute('aria-pressed',!!st.s[id]);b.innerHTML=st.s[id]?I.starF:I.star;if(view==='saved')vSaved();return}
   if(a==='onbgo'){onbHi='';show('home');window.scrollTo({top:0});return}
+  if(a==='logout'){ACC.out();return}
   if(a==='ctk'){CT.k=b.dataset.v;vContact();return}
   if(a==='rename'){st.name='';onbHi='';save();show('home');return}
   if(a==='fgo'){const u=nextU();FU=null;if(u)openU(u.id);else show('basics');return}
