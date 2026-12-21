@@ -5,4 +5,11 @@ window.OBAID_AI = "";
 window.OBAID_CONTACT = "obaid.dev77@gmail.com";
 window.OBAID_WA = "";
 // حسابات المتعلمين (Firebase): الصق هنا إعدادات مشروعك، واتركه null لتعمل بالاسم فقط
-window.OBAID_FB = null;
+window.OBAID_FB = {
+  apiKey: "AIzaSyBLmuLL8Rw2vwCKhRY1-n35Wov88zAQAUE",
+  authDomain: "turkish-obaid.firebaseapp.com",
+  projectId: "turkish-obaid",
+  storageBucket: "turkish-obaid.firebasestorage.app",
+  messagingSenderId: "293126323324",
+  appId: "1:293126323324:web:86f9e19c0037596b4c1df9"
+};
