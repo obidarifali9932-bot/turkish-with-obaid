@@ -40,8 +40,12 @@ export default {
     const size = msgs.reduce((a, m) => a + m.content.length, 0);
     if (size > 16000) return out({ error: "too_long" }, 413);
 
+    // صور اختيارية (للترجمة من الكاميرا): حتى صورتين، كل وحدة أقل من 4 ميغا تقريباً
+    const imgs = (Array.isArray(body.images) ? body.images : []).slice(0, 2)
+      .filter(i => i && typeof i.data === "string" && /^image\/(jpeg|png|webp|heic|heif)$/.test(i.mime || "") && i.data.length < 5500000);
     const contents = msgs.map(m => ({ role: m.role === "assistant" ? "model" : "user", parts: [{ text: m.content }] }));
-    const payload = JSON.stringify({ contents, generationConfig: { temperature: 0.8, maxOutputTokens: 4096 } });
+    if (imgs.length) contents[contents.length - 1].parts.unshift(...imgs.map(i => ({ inline_data: { mime_type: i.mime, data: i.data } })));
+    const payload = JSON.stringify({ contents, generationConfig: { temperature: imgs.length ? 0.2 : 0.8, maxOutputTokens: 4096 } });
     const list = env.MODEL ? [env.MODEL, ...MODELS] : MODELS;
 
     let last = "";

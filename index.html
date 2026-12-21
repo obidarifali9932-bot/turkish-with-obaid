@@ -865,7 +865,7 @@ const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math
 const M=document.getElementById('main');
 const sv=(d,f)=>`<svg viewBox="0 0 24 24" fill="${f?'currentColor':'none'}" stroke="${f?'none':'currentColor'}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><path d="${d}"/></svg>`;
 const STAR='M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z';
-const I={mail:sv('M3 6h18v12H3zM3 7l9 6 9-6'),home:sv('M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z'),cards:sv('M4 7h13v14H4zM8 3h12v14'),chat:sv('M4 5h16v11H9l-5 4z'),talk:sv('M3 4h12v8H7l-4 3zM9 15v1h8l4 3V8h-3'),ai:sv('M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 15l.7 1.8 1.8.7-1.8.7L19 20l-.7-1.8-1.8-.7 1.8-.7z'),check:sv('M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM8 12l3 3 5-6'),trophy:sv('M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8M10 17h4'),star:sv(STAR),book:sv('M4 4h7a3 3 0 0 1 3 3v14a2 2 0 0 0-2-2H4zM20 4h-6M20 4v15h-6'),fire:sv('M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 2-7 1 1 2 2 3 2 0-3-1-5 1-7z',1),bolt:sv('M13 2L4 14h7l-1 8 9-12h-7z',1),spk:sv('M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12'),bus:sv('M5 3h14v13H5zM5 10h14M8 19v-3M16 19v-3M8 13h.01M16 13h.01'),bank:sv('M3 10l9-6 9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 21h18'),doc:sv('M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6'),work:sv('M4 8h16v11H4zM9 8V5h6v3M4 13h16'),heart:sv('M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20zM12 10v5M9.5 12.5h5'),mic:sv('M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3'),send:sv('M20 4L3 11l7 3 3 7zM10 14l4-4'),rev:sv('M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5'),puzzle:sv('M3 14h8v6H3zM13 14h8v6h-8zM7 4h10v6H7z'),wand:sv('M4 20L14 10M16 3v3M19.5 4.5l-2 2M21 8h-3M12 3l1 2.5L15.5 6 13 7l-1 2.5L11 7 8.5 6 11 5z'),starF:sv(STAR,1),grid:sv('M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z'),lock:sv('M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4'),abc:sv('M3 18l4-12 4 12M4.5 14h5M14 6h3.5a3 3 0 0 1 0 6H14zM14 12h4a3 3 0 0 1 0 6h-4z'),bookO:sv('M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z'),ear:sv('M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-5 2M10 10a2 2 0 0 1 4 0'),bulb:sv('M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z'),bag:sv('M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2'),quote:sv('M4 11h5v7H4zM4 11c0-4 2-6 5-6M15 11h5v7h-5zM15 11c0-4 2-6 5-6'),news:sv('M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h4')};
+const I={lang:sv('M4 5h8M8 3v2M5.5 9c1 2.6 3.4 4.6 6 5.6M11 5c-1.2 4-3.8 7-7 8.4M13 21l4-10 4 10M14.4 17.5h5.2'),mail:sv('M3 6h18v12H3zM3 7l9 6 9-6'),home:sv('M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z'),cards:sv('M4 7h13v14H4zM8 3h12v14'),chat:sv('M4 5h16v11H9l-5 4z'),talk:sv('M3 4h12v8H7l-4 3zM9 15v1h8l4 3V8h-3'),ai:sv('M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 15l.7 1.8 1.8.7-1.8.7L19 20l-.7-1.8-1.8-.7 1.8-.7z'),check:sv('M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM8 12l3 3 5-6'),trophy:sv('M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8M10 17h4'),star:sv(STAR),book:sv('M4 4h7a3 3 0 0 1 3 3v14a2 2 0 0 0-2-2H4zM20 4h-6M20 4v15h-6'),fire:sv('M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 2-7 1 1 2 2 3 2 0-3-1-5 1-7z',1),bolt:sv('M13 2L4 14h7l-1 8 9-12h-7z',1),spk:sv('M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12'),bus:sv('M5 3h14v13H5zM5 10h14M8 19v-3M16 19v-3M8 13h.01M16 13h.01'),bank:sv('M3 10l9-6 9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 21h18'),doc:sv('M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6'),work:sv('M4 8h16v11H4zM9 8V5h6v3M4 13h16'),heart:sv('M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20zM12 10v5M9.5 12.5h5'),mic:sv('M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3'),send:sv('M20 4L3 11l7 3 3 7zM10 14l4-4'),rev:sv('M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5'),puzzle:sv('M3 14h8v6H3zM13 14h8v6h-8zM7 4h10v6H7z'),wand:sv('M4 20L14 10M16 3v3M19.5 4.5l-2 2M21 8h-3M12 3l1 2.5L15.5 6 13 7l-1 2.5L11 7 8.5 6 11 5z'),starF:sv(STAR,1),grid:sv('M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z'),lock:sv('M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4'),abc:sv('M3 18l4-12 4 12M4.5 14h5M14 6h3.5a3 3 0 0 1 0 6H14zM14 12h4a3 3 0 0 1 0 6h-4z'),bookO:sv('M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z'),ear:sv('M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-5 2M10 10a2 2 0 0 1 4 0'),bulb:sv('M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z'),bag:sv('M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2'),quote:sv('M4 11h5v7H4zM4 11c0-4 2-6 5-6M15 11h5v7h-5zM15 11c0-4 2-6 5-6'),news:sv('M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h4')};
 const sayB=t=>`<button class="ib" data-a="say" data-t="${esc(t)}" aria-label="استمع">${I.spk}</button>`;
 const exB=t=>`<button class="ib ex" data-a="ex" data-t="${esc(t)}" aria-label="اشرح لي" title="اشرح لي">${I.bulb}</button>`;
 const exS=t=>`<button class="exs" data-a="ex" data-t="${esc(t)}">${I.bulb}اشرح لي</button>`;
@@ -919,8 +919,8 @@ function nextT(){const x=tq.shift(),el=document.getElementById('toast');if(!x){t
 function confetti(n){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const cs=['#b3001b','#e6b84a','#08746f','#ffffff','#e2561a'];for(let i=0;i<n;i++){const s=document.createElement('i');s.className='cf';s.style.left=Math.random()*100+'vw';s.style.background=cs[i%cs.length];s.style.animationDelay=Math.random()*.5+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),2600)}}
 
 /* ---------- التنقل ---------- */
-const NAV=[['home','الرئيسية','home','m'],['basics','الأساسيات','abc','m mb'],['review','المراجعة','rev','m'],['cards','البطاقات','cards','m mc'],['phrases','العبارات','chat'],['talk','المحادثات','talk'],['story','قصة اليوم','bookO'],['lesson','دروسي الخاصة','wand'],['build','رتّب الجملة','puzzle'],['pron','تدريب النطق','mic'],['listen','اسمع واكتب','ear'],['quiz','الاختبارات','check'],['ai','محادثة ذكية','ai','m'],['awards','الإنجازات','trophy'],['saved','محفوظاتي','star'],['guide','القواعد والحروف','book'],['contact','راسل المبرمج','mail']];
-const NG=[['ابدأ',['home','basics','review']],['تعلّم واحفظ',['cards','phrases','talk','story','lesson']],['تدرّب',['build','pron','listen','quiz','ai']],['تقدّمك',['awards','saved','guide','contact']]];
+const NAV=[['home','الرئيسية','home','m'],['translate','الترجمة','lang'],['basics','الأساسيات','abc','m mb'],['review','المراجعة','rev','m'],['cards','البطاقات','cards','m mc'],['phrases','العبارات','chat'],['talk','المحادثات','talk'],['story','قصة اليوم','bookO'],['lesson','دروسي الخاصة','wand'],['build','رتّب الجملة','puzzle'],['pron','تدريب النطق','mic'],['listen','اسمع واكتب','ear'],['quiz','الاختبارات','check'],['ai','محادثة ذكية','ai','m'],['awards','الإنجازات','trophy'],['saved','محفوظاتي','star'],['guide','القواعد والحروف','book'],['contact','راسل المبرمج','mail']];
+const NG=[['ابدأ',['home','translate','basics','review']],['تعلّم واحفظ',['cards','phrases','talk','story','lesson']],['تدرّب',['build','pron','listen','quiz','ai']],['تقدّمك',['awards','saved','guide','contact']]];
 const NB=id=>NAV.find(n=>n[0]===id);
 document.getElementById('nav').innerHTML=`<div class="brand"><b>تعلم التركية<br>مع عبيد</b><span lang="tr">Türkçe · بالعربي</span></div>`+NG.map(g=>`<div class="ng">${g[0]}</div>`+g[1].map(id=>{const n=NB(id);return `<button data-v="${n[0]}" class="${n[3]||''}">${I[n[2]]}<span>${n[1]}</span>${n[0]==='review'?'<span class="cnt" id="rc"></span>':''}</button>`}).join('')).join('')+`<button class="m more" data-more aria-haspopup="dialog">${I.grid}<span>المزيد</span></button><div class="goal" id="goal"></div>`;
 const MO=document.getElementById('more'),MOB=document.getElementById('moreb');
@@ -949,6 +949,7 @@ function vHome(){
   const LKD=!unl(st.lv);
   M.innerHTML=fdBanner()+`<section class="hero"><div><div class="hi tr" lang="tr">Merhaba, <bdi>${esc(st.name)}</bdi>!</div><div style="opacity:.85;margin-top:4px">مرحباً يا ${esc(st.name)} · ${ACC.user?`<button class="lnk" data-a="logout">تسجيل خروج</button>`:`<button class="lnk" data-a="rename">ليس اسمك؟</button>`}</div><p>أنت في المستوى ${LN[st.lv]} (${CE[st.lv]}). ${x>=GOAL?'أنجزت هدف اليوم، أحسنت!':`باقٍ ${GOAL-x} نقطة لهدف اليوم.`}</p><div class="ctl">${LKD?`<button class="btn lt" data-v2="basics">${I.abc}تابع الأساسيات</button>`:due().length?`<button class="btn lt" data-v2="review">${I.rev}راجع ${due().length} كلمة</button>`:`<button class="btn lt" data-v2="cards">${I.cards}تابع البطاقات</button>`}<button class="btn gh" data-v2="ai">${I.ai}تحدّث مع الذكاء</button></div></div>
   <div class="rings"><div class="ring">${ring(lk,lw.length,128,'#e6b84a',Math.round(lw.length?lk/lw.length*100:0)+'%','إتقان المستوى')}</div><div class="ring">${ring(x,GOAL,128,'#ffffff',x+'/'+GOAL,'هدف اليوم')}</div></div></section>
+  ${trW()}
   ${tileGroups([['basics','الأساسيات أولاً',fdSub(),'abc'],['review','المراجعة الذكية',due().length?`${due().length} مستحقة اليوم`:'لا مراجعة الآن','rev'],['cards','البطاقات',`${lk} من ${lw.length} كلمة`,'cards'],['build','رتّب الجملة','لعبة بناء الجمل','puzzle'],['pron','تدريب النطق','تكلّم واحصل على تقييم','mic'],['story','قصة اليوم',st.story&&st.story.d===td()&&st.story.lv===st.lv?(st.story.done?'أنهيت قصة اليوم':'قصتك جاهزة'):'قصة جديدة بمستواك كل يوم','bookO'],['listen','اسمع واكتب','إملاء: اسمع الجملة واكتبها','ear'],['lesson','دروسي الخاصة',st.cl.length?`${st.cl.length} درس`:'اصنع درساً لمجالك','wand'],['phrases','العبارات',`${lp} عبارة جاهزة`,'chat'],['talk','المحادثات',`${ld} محادثات للاستماع`,'talk'],['ai','محادثة ذكية','تحدّث وصحّح أخطاءك','ai'],['quiz','الاختبارات',st.cert[st.lv]?'اجتزت هذا المستوى':'اختبار سريع واختبار اجتياز','check'],['guide','القواعد والحروف',`قواعد ${LN[st.lv]}`,'book'],['saved','محفوظاتي',`${Object.keys(st.s).filter(k=>byId[k]).length} عنصر`,'star'],['awards','الإنجازات',`${earned.length} من ${BG.length} وسام`,'trophy']])}
   <h3>مواقف ومواضيع</h3><p class="lead" style="margin-top:-6px">عبارات وكلمات ومحادثات جاهزة لأهم مواقف الحياة في تركيا، والأمثال ولغة الأخبار.</p><div class="tiles">${[['المواصلات','المواصلات العامة',1,'المترو والحافلات وبطاقة المواصلات','bus'],['الطبيب والصيدلية','عند الطبيب والصيدلية',1,'الألم والدواء والطوارئ','heart'],['العمل','في مكان العمل',2,'الدوام والإجازة والراتب والتأمين','work'],['السكن','مع صاحب البيت والجيران',2,'الإيجار والأعطال والجيران','home'],['البنك','في البنك',2,'فتح حساب، تحويل، صرف عملة','bank'],['المعاملات الحكومية','المعاملات الحكومية',2,'الإقامة والنفوس والرسوم','doc'],['التسوّق والتوصيل','التسوّق الإلكتروني والتوصيل',2,'طلب الأكل، تتبّع الشحنة، المندوب','bag'],['الأمثال والتعابير','الأمثال والتعابير',3,'أمثال تركية وما يقابلها بالعربي','quote'],['لغة الأخبار','لغة الأخبار',3,'العناوين والتصريحات والعاجل','news']].map(t=>`<button class="tile" data-a="topic" data-c="${t[1]}" data-lv="${t[2]}"><span class="ic">${I[t[4]]}</span><span><b>${t[0]}</b><small>${t[3]} · ${LN[t[2]]}</small></span></button>`).join('')}</div>
   <h3>اختبارات الاجتياز</h3><div class="lvls">${[1,2,3].map(l=>{const c=st.cert[l],w=words.filter(o=>o.l===l),k=w.filter(o=>st.k[o.id]).length;return `<div class="lvc ${c?'pass':''}"><b>${LN[l]} · ${CE[l]}</b><small>${c?`اجتزته بنتيجة ${c.s}/20`:`أتقنت ${k} من ${w.length} كلمة`}</small><div class="bar"><i style="width:${w.length?k/w.length*100:0}%;${c?'background:var(--gold)':''}"></i></div></div>`}).join('')}</div>
@@ -1000,7 +1001,7 @@ Reply ONLY with one JSON object, no other text:
 {"tr":"your reply in Turkish","p":"pronunciation of tr in Arabic letters (use گ for g, پ for p, ڤ for v, تش for ç, ژ for j; ğ is silent and is never written as ع or غ; Turkish s is س never ص, h is ه never ح, t is ت never ط, k is ك never ق; e is a fatha, ı is a kasra, i is ي; never use hyphens)","ar":"Arabic translation of tr","fix":"if the learner's last Turkish message had mistakes: a short, kind explanation in Arabic; otherwise empty","better":"the corrected or more natural Turkish version of the learner's last message, or if they wrote Arabic, how to say it in Turkish; empty if it was already perfect or there is no learner message","hints":[{"tr":"a short possible reply for the learner in Turkish","ar":"its Arabic meaning"}]}
 Give exactly 3 hints suited to the level.`}
 function aiInput(){const a=[{role:'user',content:sysP()+'\n\nStart the conversation now with your opening line.'}];ac.m.forEach(m=>{const it=m.r==='ai'?{role:'assistant',content:JSON.stringify({tr:m.d.tr,p:m.d.p,ar:m.d.ar})}:{role:'user',content:'Learner: '+m.t};const l=a[a.length-1];if(l.role===it.role)l.content+='\n\n'+it.content;else a.push(it)});return a}
-function parseAI(t){let o=null;try{o=JSON.parse((t.match(/\{[\s\S]*\}/)||[''])[0])}catch(e){}if(!o||typeof o!=='object')return{tr:String(t||''),p:'',ar:'',fix:'',better:'',hints:[]};const S=v=>typeof v==='string'?v:'';return{tr:S(o.tr),p:S(o.p),ar:S(o.ar),fix:S(o.fix),better:S(o.better),hints:(Array.isArray(o.hints)?o.hints:[]).slice(0,3).map(h=>typeof h==='string'?{tr:h,ar:''}:{tr:S(h&&h.tr),ar:S(h&&h.ar)}).filter(h=>h.tr)}}
+function parseAI(t){let o=null;try{o=JSON.parse((t.match(/\{[\s\S]*\}/)||[''])[0])}catch(e){}if(!o||typeof o!=='object')return{tr:String(t||''),p:'',ar:'',fix:'',better:'',hints:[]};const S=v=>typeof v==='string'?v:'';return{tr:S(o.tr),p:trP(S(o.tr)),ar:S(o.ar),fix:S(o.fix),better:S(o.better),hints:(Array.isArray(o.hints)?o.hints:[]).slice(0,3).map(h=>typeof h==='string'?{tr:h,ar:''}:{tr:S(h&&h.tr),ar:S(h&&h.ar)}).filter(h=>h.tr)}}
 async function ask(){
   if(!AI||ac.busy)return;ac.busy=true;ac.err='';drawAC();
   try{const r=await AI(aiInput(),{cache:false});const d=parseAI(r.text);const last=ac.m[ac.m.length-1];if(last&&last.r==='me'&&(d.better||d.fix)){last.better=d.better;last.fix=d.fix}ac.m.push({r:'ai',d})}
@@ -1165,7 +1166,7 @@ Give exactly 12 words and 8 phrases: the most useful ones for real situations in
   try{
     const r=await AI(prompt,{cache:false});const o=JSON.parse((String(r.text).match(/\{[\s\S]*\}/)||[''])[0]);
     const S=v=>typeof v==='string'?v.trim().slice(0,220):'';
-    const cv=a=>{const seen=new Set();return(Array.isArray(a)?a:[]).map(x=>[S(x&&x.tr),S(x&&x.p),S(x&&x.ar),S(x&&x.n)]).filter(x=>x[0]&&x[2]&&!seen.has(x[0])&&seen.add(x[0]))};
+    const cv=a=>{const seen=new Set();return(Array.isArray(a)?a:[]).map(x=>[S(x&&x.tr),trP(S(x&&x.tr)),S(x&&x.ar),S(x&&x.n)]).filter(x=>x[0]&&x[2]&&!seen.has(x[0])&&seen.add(x[0]))};
     const w=cv(o.words).slice(0,15),p=cv(o.phrases).slice(0,10);if(!w.length&&!p.length)throw{};
     const L={id:Date.now().toString(36),t:S(o.title).slice(0,60)||topic,q:topic,l:st.lv,d:td(),w,p};
     st.cl.unshift(L);if(st.cl.length>30)st.cl.length=30;rebuildC();[...w,...p].forEach(x=>addR('c|'+L.id+'|'+x[0],0));LS.open=L.id;LS.topic='';addXP(10);
@@ -1309,6 +1310,98 @@ function vContact(){const em=!!DEVMAIL,wa=!!window.OBAID_WA,ok=CT.t.trim().lengt
   <p class="lead" style="font-size:13px;margin-top:10px">${em||wa?'':'الإرسال عبر GitHub يحتاج حساب GitHub مجاني. '}رسالتك تنفتح جاهزة، وبس تضغط إرسال.</p></div>`;
   const t=document.getElementById('ctt');t.addEventListener('input',()=>{CT.t=t.value;const ok=CT.t.trim().length>=3;document.querySelectorAll('[data-ct]').forEach(a=>{a.href=ctURL(a.dataset.ct);if(ok)a.removeAttribute('aria-disabled');else a.setAttribute('aria-disabled','true')})});}
 document.addEventListener('click',e=>{const a=e.target.closest('[data-ct]');if(a&&a.getAttribute('aria-disabled')==='true'){e.preventDefault();const t=document.getElementById('ctt');if(t)t.focus()}});
+
+/* ---------- النطق بالحروف العربية (قواعد ثابتة) ---------- */
+const trPW=(()=>{const C={b:'ب',c:'ج',ç:'تش',d:'د',f:'ف',g:'گ',h:'ه',j:'ژ',k:'ك',l:'ل',m:'م',n:'ن',p:'پ',r:'ر',s:'س',ş:'ش',t:'ت',v:'ڤ',y:'ي',z:'ز',x:'كس',w:'ڤ',q:'ك'};
+const V='aeıioöuü',BACK='aıou';
+const INI={a:'آ',e:'اَ',ı:'اِ',i:'إي',o:'أو',ö:'أُو',u:'أو',ü:'أُو'};
+const AFT={a:'آ',e:'ئَ',ı:'ئِ',i:'ئي',o:'أو',ö:'أُو',u:'أو',ü:'أُو'};
+const MED={a:'ا',e:'َ',ı:'ِ',i:'ي',o:'و',ö:'ُو',u:'و',ü:'ُو'};
+function word(w){
+  w=w.replace(/â/g,'a').replace(/î/g,'i').replace(/û/g,'u');
+  let o='',prevV=null,prevC=null;
+  for(let i=0;i<w.length;i++){
+    const ch=w[i],nx=w[i+1];
+    if(V.includes(ch)){
+      let s;
+      if(i===0)s=(ch==='i'&&w[1]&&w[2]&&!V.includes(w[1])&&!V.includes(w[2]))?'إ':INI[ch];
+      else if(prevV&&prevC===null)s=AFT[ch];   // vowel right after a vowel
+      else s=MED[ch];
+      if(prevV==='i'&&ch==='i'&&prevC===null)s='ي';
+      if(ch==='e'&&i===w.length-1&&i>0&&prevC)s='َه';
+      o+=s;prevV=ch;prevC=null;continue}
+    if(ch==='ğ'){
+      const nv=nx&&V.includes(nx);
+      if(prevV&&!BACK.includes(prevV)){ if(nv){o+='ي';prevC='y';} }
+      else if(!nv&&prevV==='a'){o+='ا'}
+      // back vowel + ğ + vowel: next vowel written like after a vowel
+      if(nv&&prevV&&BACK.includes(prevV))prevC=null;
+      continue}
+    if(C[ch]){
+      if(ch===prevC&&!(ch==='ç'||ch==='y')){o+='ّ';continue}
+      if(ch==='y'&&nx==='i'&&o.endsWith('ي')&&prevV==='i'&&prevC===null){o+='ي';i++;continue}
+      if(ch==='y'&&nx&&'aeouöü'.includes(nx)&&o.endsWith('ي')&&prevV==='i'&&prevC===null){prevC='y';continue}
+      o+=C[ch];prevC=ch;if(i>0)prevV=prevV; // keep
+      // a consonant ends a vowel run
+      prevV=prevV; continue}
+    o+=ch;
+  }
+  return o}
+function trP(s){s=String(s||'');
+  return s.toLocaleLowerCase('tr').replace(/[’']/g,'').replace(/-/g,' ')
+   .split(/([a-zçğıöşüâîû]+)/).map((p,i)=>i%2?word(p):p.replace(/\?/g,'؟').replace(/,/g,'،').replace(/;/g,'؛').replace(/"([^"]*)"/g,'«$1»').replace(/\.\.\./g,'…').replace(/\.(\s|$)/g,'$1'))
+   .join('').replace(/\s+/g,' ').trim().replace(/[.]$/,'');
+}
+
+return trP})();
+function trP(s){return trPW(s)}
+
+/* ---------- الترجمة (نص أو صورة) ---------- */
+let IMGOK=false;
+const TRS={t:'',busy:false,err:'',res:null,img:null};
+function trW(){const r=TRS.res,ai=aiSt==='ok';
+  return `<section id="trw" aria-label="الترجمة" style="margin:16px 0;padding:16px;border:1px solid var(--line);border-radius:20px;background:var(--card);box-shadow:var(--sh)">
+  <h3 style="margin:0 0 4px;display:flex;align-items:center;gap:8px"><span class="ic" aria-hidden="true" style="display:inline-flex;width:22px">${I.lang}</span>ترجم من التركي</h3>
+  <p class="lead" style="margin:0 0 10px;font-size:14px">اكتب جملة تركية${ai&&IMGOK?' أو صوّر لوحة أو منيو أو ورقة':''}، وتطلع لك الترجمة والنطق. وتقدر تكتب بالعربي وأترجمه للتركي.</p>
+  <form id="trf"><textarea id="trt" rows="2" dir="auto" maxlength="600" aria-label="النص اللي تبي تترجمه" placeholder="مثلاً: Bugün hava çok güzel" style="width:100%;box-sizing:border-box;font:inherit;font-size:17px;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--sf);color:inherit;resize:vertical">${esc(TRS.t)}</textarea>
+  <div class="acts" style="margin-top:10px"><button class="btn pri" ${TRS.busy?'disabled':''}>ترجم</button>${ai&&IMGOK?`<label class="btn" for="trc" role="button" tabindex="0" ${TRS.busy?'aria-disabled="true"':''}>📷 صوّر نص</label><input type="file" id="trc" accept="image/*" capture="environment" hidden>`:''}${TRS.res||TRS.img?'<button type="button" class="btn" data-a="trclr">مسح</button>':''}</div></form>
+  ${TRS.img?`<img src="${TRS.img}" alt="الصورة اللي صوّرتها" style="display:block;max-width:100%;max-height:220px;border-radius:12px;margin-top:12px">`:''}
+  ${TRS.busy?'<p class="lead" role="status" style="margin:12px 0 0">جاري الترجمة…</p>':''}${TRS.err?`<p class="err" role="alert" style="margin:12px 0 0;text-align:start">${esc(TRS.err)}</p>`:''}
+  ${r?`<div style="margin-top:12px;padding:14px;border-radius:14px;background:var(--sf)" aria-live="polite">
+    ${r.tr?`<div style="display:flex;gap:10px;align-items:flex-start"><div style="flex:1;min-width:0"><div class="tr" lang="tr" dir="ltr" style="font-weight:700;font-size:19px;text-align:left;white-space:pre-wrap">${esc(r.tr)}</div><div class="p" style="margin-top:4px">${esc(trP(r.tr))}</div></div>${sayB(r.tr.slice(0,400))}</div>`:''}
+    ${r.ar?`<div style="font-size:19px;margin-top:10px;line-height:1.7;white-space:pre-wrap">${esc(r.ar)}</div>`:''}
+    ${r.words.length?`<details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">معاني الكلمات (${r.words.length})</summary>${r.words.map(w=>`<div class="row" style="margin-top:8px;padding:8px 10px"><div class="t"><span class="tr" lang="tr" style="font-weight:700">${esc(w[0])}</span><div class="p">${esc(trP(w[0]))}</div><div>${esc(w[1])}</div></div>${sayB(w[0])}</div>`).join('')}</details>`:''}
+    ${r.note?`<p style="margin:10px 0 0;font-size:15px">💡 ${esc(r.note)}</p>`:''}
+    ${r.src==='lib'?'<small style="display:block;margin-top:8px;color:var(--mute)">✓ من مكتبة التطبيق</small>':r.src==='gloss'?'<small style="display:block;margin-top:8px;color:var(--mute)">ترجمة تقريبية من قاموس التطبيق (بدون ذكاء)</small>':''}
+  </div>`:''}</section>`}
+function drawTr(){const w=document.getElementById('trw');if(w)w.outerHTML=trW()}
+function vTranslate(){M.innerHTML='<h2>الترجمة</h2>'+trW()}
+function trLocal(t){const ar=/[\u0621-\u064A]/.test(t);
+  if(ar){const r=libSearch(t,4);if(!r.length)return null;return{tr:r[0].tr,ar:r[0].a,words:r.slice(1).map(x=>[x.tr,x.a]),note:r.length>1?'أقرب عبارة من مكتبة التطبيق، وتحتها عبارات قريبة.':'أقرب عبارة من مكتبة التطبيق.',src:'lib'}}
+  const e=offEx(t);if(!e)return null;const ws=e.parts.filter(p=>p.ar).map(p=>[p.w,p.ar]);
+  if(e.meaning)return{tr:t,ar:e.meaning,words:ws,note:'',src:'lib'};if(ws.length)return{tr:t,ar:ws.map(w=>w[1]).join(' + '),words:ws,note:'',src:'gloss'};return null}
+function shrinkImg(file){return new Promise((ok,no)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{const k=Math.min(1,1280/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);c.toBlob(b=>b?ok(b):no(new Error('img')),'image/jpeg',.8)};im.onerror=()=>{URL.revokeObjectURL(u);no(new Error('img'))};im.src=u})}
+async function doTr(file){if(TRS.busy)return;const t=TRS.t.trim();TRS.err='';
+  if(!file&&!t){TRS.err='اكتب نص أول.';return drawTr()}
+  const ar=!file&&/[\u0621-\u064A]/.test(t)&&!/[a-zçğıöşü]{3}/i.test(t);
+  if(aiSt!=='ok'){if(file){TRS.err='الترجمة من الصورة تحتاج الذكاء.';return drawTr()}const o=trLocal(t);TRS.res=o;TRS.err=o?'':'ما لقيت ترجمة لهالنص في مكتبة التطبيق. جرّب كلمات أو عبارات أبسط.';TRS.img=null;return drawTr()}
+  let blob=null;if(file){try{blob=await shrinkImg(file)}catch(e){TRS.err='ما قدرت أفتح الصورة. جرّب صورة ثانية.';return drawTr()}if(TRS.img)URL.revokeObjectURL(TRS.img);TRS.img=URL.createObjectURL(blob)}else{if(TRS.img)URL.revokeObjectURL(TRS.img);TRS.img=null}
+  TRS.busy=true;TRS.res=null;drawTr();
+  const prompt=`You are a precise Turkish-Arabic translator helping an Arabic-speaking (Gulf) learner of Turkish.
+${blob?'Read all the Turkish text visible in the attached photo (signs, menus, labels, documents, screens) in natural reading order, fixing obvious misreadings. If there is no Turkish text in the photo, leave "tr" and "ar" empty and explain in Arabic in "note" what the photo shows.':ar?'Translate this Arabic text into natural, correct, everyday Turkish.':'Translate this Turkish text into natural, easy Arabic.'}
+${blob?'':'Text: """'+t.slice(0,600)+'"""'}
+Reply ONLY with one JSON object, no other text:
+{"tr":"${ar?'your Turkish translation':'the Turkish text'}","ar":"${ar?'the original Arabic text':'the Arabic translation'}","words":[["an important Turkish word or short phrase as it appears in tr","its Arabic meaning here"]],"note":"one short helpful note in Arabic (what the sign means, politeness, or grammar), or empty"}
+Give up to 10 words. Do not write any pronunciation. Use correct Turkish letters (ç ğ ı ö ş ü).`;
+  try{const r=await AI(prompt,blob?{cache:false,images:[blob]}:{cache:false});const o=JSON.parse((String(r.text).match(/\{[\s\S]*\}/)||[''])[0]);const S=(v,n)=>typeof v==='string'?v.trim().slice(0,n):'';
+    const res={tr:S(o.tr,1500),ar:S(o.ar,2000),words:(Array.isArray(o.words)?o.words:[]).map(w=>Array.isArray(w)?[S(w[0],80),S(w[1],120)]:[S(w&&w.tr,80),S(w&&w.ar,120)]).filter(w=>w[0]&&w[1]).slice(0,12),note:S(o.note,400),src:'ai'};
+    if(!res.tr&&!res.ar&&!res.note)throw{};TRS.res=res;if(res.tr&&!blob&&!ar)addXP(2)}
+  catch(e){const c=e&&e.code;TRS.err=c==='rate_limited'?'الذكاء مشغول شوي، جرّب بعد لحظات.':c==='not_granted'?'الذكاء غير مفعّل هنا.':'ما قدرت أترجم الحين، جرّب مرة ثانية.';if(!blob){const o=trLocal(t);if(o){TRS.res=o;TRS.err=''}}}
+  TRS.busy=false;drawTr()}
+M.addEventListener('submit',e=>{if(e.target.id==='trf'){e.preventDefault();const t=document.getElementById('trt');TRS.t=t?t.value:'';doTr(null)}});
+M.addEventListener('input',e=>{if(e.target.id==='trt')TRS.t=e.target.value});
+M.addEventListener('keydown',e=>{if(e.target.id==='trt'&&e.key==='Enter'&&!e.shiftKey){e.preventDefault();TRS.t=e.target.value;doTr(null)}if(e.target.matches&&e.target.matches('label[for=trc]')&&(e.key==='Enter'||e.key===' ')){e.preventDefault();e.target.click()}});
+M.addEventListener('change',e=>{if(e.target.id==='trc'&&e.target.files&&e.target.files[0])doTr(e.target.files[0])});
 /* ---------- اشرح لي ---------- */
 const EXC=new Map(),EXP=new Set(),EX={t:'',err:'',from:null};
 const SH=document.getElementById('sheet'),SHB=document.getElementById('shb');
@@ -1365,7 +1458,7 @@ Reply ONLY with one JSON object, no other text:
 Give 6 key words and exactly 3 questions with 3 options each; "answer" is the 0-based index of the correct option. Use correct Turkish letters (ç ğ ı ö ş ü).`;
   try{
     const r=await AI(prompt,{cache:false});const o=JSON.parse((String(r.text).match(/\{[\s\S]*\}/)||[''])[0]);const S=v=>typeof v==='string'?v.trim().slice(0,300):'';
-    const ss=(Array.isArray(o.sentences)?o.sentences:[]).map(x=>[S(x&&x.tr),S(x&&x.p),S(x&&x.ar)]).filter(x=>x[0]).slice(0,14);if(ss.length<3)throw{};
+    const ss=(Array.isArray(o.sentences)?o.sentences:[]).map(x=>[S(x&&x.tr),trP(S(x&&x.tr)),S(x&&x.ar)]).filter(x=>x[0]).slice(0,14);if(ss.length<3)throw{};
     const w=(Array.isArray(o.words)?o.words:[]).map(x=>[S(x&&x.tr),S(x&&x.ar)]).filter(x=>x[0]&&x[1]).slice(0,8);
     const qq=(Array.isArray(o.questions)?o.questions:[]).map(x=>{const op=(Array.isArray(x&&x.options)?x.options:[]).map(S).filter(Boolean).slice(0,4),a=Number(x&&x.answer);if(!x||op.length<2||!(a>=0&&a<op.length))return null;const ix=shuf(op.map((_,i)=>i));return{q:S(x.q),o:ix.map(i=>op[i]),a:ix.indexOf(a)}}).filter(x=>x&&x.q).slice(0,3);
     st.story={d:td(),lv:st.lv,t:S(o.title).slice(0,80)||'Bugünün hikâyesi',ta:S(o.title_ar).slice(0,80),s:ss,w,q:qq,ans:[],done:false};SY.open=new Set();SY.all=false;save();
@@ -1578,7 +1671,7 @@ function closeBud(f){if(BU.hidden)return;BU.hidden=true;if(f)BF.focus()}
 function drawBud(){
   const n=esc(st.name||'');let h=`<div class="hd"><div style="display:flex;gap:10px;align-items:center">${BA}<div><b style="font-size:19px">عبيد <span style="font-weight:500;font-size:14px;color:var(--mute)">(المساعد)</span></b><small style="display:block;color:var(--mute)">مساعدك في رحلة التركي</small></div></div><button class="ib" data-a="bclose" aria-label="إغلاق">✕</button></div><div class="bch" id="bch">`;
   h+=`<div class="bm him">${BA}<div class="tx">هلا ${n}! أنا عبيد، مساعدك هنا 👋\nاسألني عن أي كلمة أو قاعدة تركية، أو كيف تستخدم التطبيق، وأنا أشرح لك بالعربي.</div></div>`;
-  bd.m.forEach(m=>{if(m.r==='me')h+=`<div class="bm me">${esc(m.t)}</div>`;else h+=`<div class="bm him">${BA}<div class="tx">${esc(m.t)}${m.go&&V[m.go]?`<div style="margin-top:8px"><button class="btn pri" data-a="bgo" data-v="${m.go}" style="min-height:40px;padding:6px 14px">افتح: ${esc((NB(m.go)||[0,m.go])[1])}</button></div>`:''}${m.list?m.list.map(x=>`<div class="row" style="margin-top:8px;padding:8px 10px"><div class="t"><span class="tr" lang="tr" style="font-weight:700">${esc(x.tr)}</span><div class="p">${esc(x.p)}</div><div>${esc(x.a)}</div></div>${sayB(x.tr)}</div>`).join(''):''}${m.tr?`<div style="margin-top:6px;display:flex;gap:6px;align-items:center"><span class="tr" lang="tr" style="font-weight:700">${esc(m.tr)}</span>${sayB(m.tr)}</div>`:''}</div></div>`});
+  bd.m.forEach(m=>{if(m.r==='me')h+=`<div class="bm me">${esc(m.t)}</div>`;else h+=`<div class="bm him">${BA}<div class="tx">${esc(m.t)}${m.go&&V[m.go]?`<div style="margin-top:8px"><button class="btn pri" data-a="bgo" data-v="${m.go}" style="min-height:40px;padding:6px 14px">افتح: ${esc((NB(m.go)||[0,m.go])[1])}</button></div>`:''}${m.list?m.list.map(x=>`<div class="row" style="margin-top:8px;padding:8px 10px"><div class="t"><span class="tr" lang="tr" style="font-weight:700">${esc(x.tr)}</span><div class="p">${esc(x.p)}</div><div>${esc(x.a)}</div></div>${sayB(x.tr)}</div>`).join(''):''}${m.tr?`<div style="margin-top:6px;display:flex;gap:6px;align-items:center"><span style="flex:1;min-width:0"><span class="tr" lang="tr" style="font-weight:700">${esc(m.tr)}</span><span class="p" style="display:block">${esc(trP(m.tr))}</span></span>${sayB(m.tr)}</div>`:''}</div></div>`});
   if(bd.busy)h+=`<div class="typing">عبيد يكتب…</div>`;
   if(bd.err)h+=`<div class="err">${esc(bd.err)}</div>`;
   h+=`</div>`;
@@ -1587,13 +1680,13 @@ function drawBud(){
   BUB.innerHTML=h;const c=document.getElementById('bch');if(c&&c.lastElementChild)c.lastElementChild.scrollIntoView({block:'nearest'});
 }
 async function askBud(q){q=q.trim().slice(0,400);if(!q||bd.busy)return;if(!AI){bd.m.push({r:'me',t:q});bd.m.push(Object.assign({r:'him'},localBud(q)));drawBud();const i=document.getElementById('bin');if(i)i.focus();return}bd.m.push({r:'me',t:q});bd.busy=true;bd.err='';drawBud();
-  const sys=`You are «عبيد» (Obaid), the in-app assistant, a warm, funny Gulf-Arab friend who helps ${JSON.stringify(st.name||'the learner')} learn Turkish inside the app «تعلم التركية مع عبيد». Reply in friendly Gulf Arabic, short (max ~90 words), practical. When you teach Turkish, give the Turkish with its pronunciation in Arabic letters (use گ for g, پ for p, ڤ for v, تش for ç, ژ for j; ğ is silent and is never written as ع or غ; Turkish s is س never ص, h is ه never ح, t is ت never ط, k is ك never ق; e is a fatha, ı is a kasra, i is ي; never use hyphens) and meaning. The learner's level is ${LN[st.lv]} (${CE[st.lv]}), currently on the screen "${view}", basics ${unl(st.lv)?'done':'not finished yet (other sections stay locked until the basics test is passed)'}, ${due().length} words due for review today, ${st.xp} XP.
+  const sys=`You are «عبيد» (Obaid), the in-app assistant, a warm, funny Gulf-Arab friend who helps ${JSON.stringify(st.name||'the learner')} learn Turkish inside the app «تعلم التركية مع عبيد». Reply in friendly Gulf Arabic, short (max ~90 words), practical. When you teach Turkish, write the Turkish in Turkish (Latin) letters with its Arabic meaning, and never write Arabic-letter pronunciation: the app shows the correct pronunciation itself. The learner's level is ${LN[st.lv]} (${CE[st.lv]}), currently on the screen "${view}", basics ${unl(st.lv)?'done':'not finished yet (other sections stay locked until the basics test is passed)'}, ${due().length} words due for review today, ${st.xp} XP.
 App sections (id=name): ${VN()}. If a section would help, set "go" to its id.
-Reply ONLY with JSON: {"reply":"your Arabic message","tr":"one Turkish word or sentence worth hearing, or empty","go":"section id or empty"}`;
+Reply ONLY with JSON: {"reply":"your Arabic message","trs":["up to 3 Turkish words or sentences from your reply that the learner should hear and learn"],"go":"section id or empty"}`;
   const hist=bd.m.slice(-10);while(hist.length&&hist[0].r!=='me')hist.shift();const msgs=[];
   hist.forEach((m,k)=>{const it={role:m.r==='me'?'user':'assistant',content:m.r==='me'?(k===0?sys+'\n\n':'')+'Learner: '+m.t:JSON.stringify({reply:m.t,tr:m.tr||'',go:m.go||''})};const l=msgs[msgs.length-1];if(l&&l.role===it.role)l.content+='\n\n'+it.content;else msgs.push(it)});
   try{const r=await AI(msgs,{cache:false});let o=null;try{o=JSON.parse((String(r.text).match(/\{[\s\S]*\}/)||[''])[0])}catch(e){}
-    const S=v=>typeof v==='string'?v.trim():'';bd.m.push(o?{r:'him',t:S(o.reply).slice(0,1200)||'…',tr:S(o.tr).slice(0,160),go:S(o.go)}:{r:'him',t:String(r.text||'').slice(0,1200)})}
+    const S=v=>typeof v==='string'?v.trim():'';bd.m.push(o?{r:'him',t:S(o.reply).slice(0,1200)||'…',list:[...(Array.isArray(o.trs)?o.trs:[]),o.tr].map(S).filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i).slice(0,3).map(v=>({tr:v.slice(0,160),p:trP(v.slice(0,160)),a:''})),go:S(o.go)}:{r:'him',t:String(r.text||'').slice(0,1200)})}
   catch(e){const c=e&&e.code;bd.err=c==='rate_limited'?'عبيد مشغول شوي، جرّب بعد لحظات.':c==='not_granted'?'الذكاء غير مفعّل هنا.':'ما وصلني ردّ، جرّب مرة ثانية.';if(c==='not_granted')aiSt='no';bd.m.pop()}
   bd.busy=false;if(!BU.hidden){drawBud();const i=document.getElementById('bin');if(i)i.focus()}}
 BF.addEventListener('click',openBud);
@@ -1601,7 +1694,7 @@ BU.addEventListener('click',e=>{if(e.target===BU)return closeBud(1);const b=e.ta
   if(a==='bclose')closeBud(1);else if(a==='say'){hush();say(b.dataset.t)}else if(a==='bsug')askBud(b.dataset.t);else if(a==='bgo'){closeBud();show(b.dataset.v);window.scrollTo({top:0})}});
 BU.addEventListener('submit',e=>{e.preventDefault();const i=document.getElementById('bin');if(i){const v=i.value;i.value='';askBud(v)}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!BU.hidden){e.preventDefault();closeBud(1)}});
-const V={basics:vBasics,story:vStory,listen:vListen,pron:vPron,review:vReview,build:vBuild,lesson:vLesson,home:vHome,cards:vCards,phrases:vPhrases,talk:vTalk,ai:vAI,quiz:vQuiz,awards:vAwards,saved:vSaved,guide:vGuide,contact:vContact};
+const V={basics:vBasics,story:vStory,listen:vListen,pron:vPron,review:vReview,build:vBuild,lesson:vLesson,home:vHome,cards:vCards,phrases:vPhrases,talk:vTalk,ai:vAI,quiz:vQuiz,awards:vAwards,saved:vSaved,guide:vGuide,contact:vContact,translate:vTranslate};
 let view='home';
 function show(v,keep){if(!V[v])v='home';closeEx(true);closeMore();closeBud();if(v!==view&&DI&&DI.active())DI.stop().catch(()=>{});if(v!==view||!keep)hush();if(v!=='basics'||!keep&&view!=='basics')FU=null;view=v;document.querySelectorAll('#nav button').forEach(b=>b.toggleAttribute('aria-current',b.dataset.v===v)&&b.setAttribute('aria-current','page'));const pv=M.dataset.v;M.dataset.v=v;if(!st.name||onbHi||ACC.need()){vOnb();BF.hidden=true;return}document.body.classList.remove('onb');BF.hidden=false;document.body.classList.toggle('noBud',v==='ai');(LOCKV.has(v)&&!unl(st.lv)?vLock:V[v])();if(pv!==v){M.classList.remove('vin');void M.offsetWidth;M.classList.add('vin')}const mb=document.querySelector('#nav .more');if(mb)mb.classList.toggle('on',!['home','basics','cards','review','ai'].includes(v));try{if(location.hash.slice(1)!==v)history.replaceState(null,'','#'+v)}catch(e){}}
 document.getElementById('nav').addEventListener('click',e=>{if(e.target.closest('[data-more]')){openMore();return}const b=e.target.closest('[data-v]');if(b){show(b.dataset.v);window.scrollTo({top:0})}});
@@ -1617,6 +1710,7 @@ M.addEventListener('click',e=>{
   if(a==='star'){e.stopPropagation();const id=b.dataset.id;if(st.s[id])delete st.s[id];else st.s[id]=1;save();b.classList.toggle('on',!!st.s[id]);b.setAttribute('aria-pressed',!!st.s[id]);b.innerHTML=st.s[id]?I.starF:I.star;if(view==='saved')vSaved();return}
   if(a==='onbgo'){onbHi='';show('home');window.scrollTo({top:0});return}
   if(a==='logout'){ACC.out();return}
+  if(a==='trclr'){TRS.t='';TRS.res=null;TRS.err='';if(TRS.img)URL.revokeObjectURL(TRS.img);TRS.img=null;drawTr();const t=document.getElementById('trt');if(t)t.focus();return}
   if(a==='ctk'){CT.k=b.dataset.v;vContact();return}
   if(a==='rename'){st.name='';onbHi='';save();show('home');return}
   if(a==='fgo'){const u=nextU();FU=null;if(u)openU(u.id);else show('basics');return}
@@ -1689,8 +1783,8 @@ checkB();quiet=false;hud();show(location.hash.slice(1)||'home');
 
 /* ---------- القدرات ---------- */
 if(window.claude&&claude.use){
-  const aiRe=()=>{if(!BU.hidden)drawBud();if(view==='ai')vAI();if(view==='lesson')vLesson();if(view==='story')vStory();if(!SH.hidden){if(EX.t&&!EXC.has(EX.t)&&aiSt!=='ok'){const o=offEx(EX.t);if(o)EXC.set(EX.t,o)}drawEx();if(EX.t&&!EXC.has(EX.t))fetchEx(EX.t)}};
-  claude.use('sample').then(s=>{AI=s;aiSt=s?'ok':'no';aiRe()}).catch(()=>{aiSt='no';aiRe()});
+  const aiRe=()=>{if(document.getElementById('trw'))drawTr();if(!BU.hidden)drawBud();if(view==='ai')vAI();if(view==='lesson')vLesson();if(view==='story')vStory();if(!SH.hidden){if(EX.t&&!EXC.has(EX.t)&&aiSt!=='ok'){const o=offEx(EX.t);if(o)EXC.set(EX.t,o)}drawEx();if(EX.t&&!EXC.has(EX.t))fetchEx(EX.t)}};
+  claude.use('sample').then(s=>{AI=s;aiSt=s?'ok':'no';aiRe();if(s&&s.limits)Promise.resolve(s.limits()).then(l=>{IMGOK=!!(l&&l.images);if(document.getElementById('trw'))drawTr()}).catch(()=>{})}).catch(()=>{aiSt='no';aiRe()});
   claude.use('dictation').then(d=>{DI=d;diSt=d?'ok':'no';if(d){d.onPartial(e=>onPart(e.text||''));d.onFinal(e=>onFin(e.text||''));d.onState(onDS)}if(view==='pron')drawP();if(view==='ai')vAI()}).catch(()=>{diSt='no';if(view==='pron')drawP()});
   claude.use('tts').then(t=>{if(!t)return;TT=t;try{t.onLine(({id})=>{if(!id)return;id=String(id);if(view==='talk'&&id[0]==='l')mark(+id.slice(1));if(view==='story'&&id[0]==='s')smark(+id.slice(1))})}catch(e){}}).catch(()=>{});
   Promise.all([claude.use('db'),claude.use('user')]).then(async([db,u])=>{
@@ -1702,14 +1796,16 @@ if(window.claude&&claude.use){
 }else{
   /* نسخة الويب المستقلة: الذكاء عبر خادم Gemini المجاني، والصوت من المتصفح */
   const AIU=(window.OBAID_AI||'').trim();
-  const reAll=()=>{if(!BU.hidden)drawBud();if(view==='pron')drawP();if(view==='ai')vAI();if(view==='lesson')vLesson();if(view==='story')vStory();if(!SH.hidden){if(EX.t&&!EXC.has(EX.t)&&aiSt!=='ok'){const o=offEx(EX.t);if(o)EXC.set(EX.t,o)}drawEx();if(EX.t&&!EXC.has(EX.t))fetchEx(EX.t)}};
+  const reAll=()=>{if(document.getElementById('trw'))drawTr();if(!BU.hidden)drawBud();if(view==='pron')drawP();if(view==='ai')vAI();if(view==='lesson')vLesson();if(view==='story')vStory();if(!SH.hidden){if(EX.t&&!EXC.has(EX.t)&&aiSt!=='ok'){const o=offEx(EX.t);if(o)EXC.set(EX.t,o)}drawEx();if(EX.t&&!EXC.has(EX.t))fetchEx(EX.t)}};
   if(AIU){
-    AI=async(x)=>{const messages=typeof x==='string'?[{role:'user',content:x}]:x;
-      const ctl=new AbortController(),to=setTimeout(()=>ctl.abort(),45000);
-      try{const r=await fetch(AIU,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({messages}),signal:ctl.signal});
+    const b64=b=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(String(r.result).split(',')[1]);r.onerror=no;r.readAsDataURL(b)});
+    AI=async(x,op)=>{const messages=typeof x==='string'?[{role:'user',content:x}]:x;
+      const images=op&&op.images?await Promise.all(op.images.slice(0,2).map(async b=>({mime:b.type||'image/jpeg',data:await b64(b)}))):undefined;
+      const ctl=new AbortController(),to=setTimeout(()=>ctl.abort(),images?90000:45000);
+      try{const r=await fetch(AIU,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({messages,images}),signal:ctl.signal});
         const j=await r.json().catch(()=>({}));if(!r.ok||!j.text){const e=new Error(j.error||('HTTP '+r.status));e.code=r.status===429?'rate_limited':'upstream_error';if(r.status===429||r.status>=500){aiSt='no';setTimeout(reAll,0)}throw e}return{text:j.text}}
       finally{clearTimeout(to)}};
-    aiSt='ok';
+    aiSt='ok';IMGOK=true;
   }else aiSt='no';
   const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
   if(SR){
