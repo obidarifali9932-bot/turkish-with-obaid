@@ -1,6 +1,6 @@
 // رابط خادم الذكاء (Cloudflare Worker). اتركه فارغاً لتعمل المكتبة الجاهزة فقط.
 // مثال: window.OBAID_AI = "https://obaid-ai.your-name.workers.dev";
-window.OBAID_AI = "";
+window.OBAID_AI = "https://lingering-brook-7e52obaid-ai.obaid-dev77.workers.dev";
 // للتواصل: إيميل المبرمج أو رقم واتساب (اختياري)
 window.OBAID_CONTACT = "obaid.dev77@gmail.com";
 window.OBAID_WA = "";
