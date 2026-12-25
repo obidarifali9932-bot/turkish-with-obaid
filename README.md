@@ -1,6 +1,6 @@
 # تعلم التركية مع عبيد
 
-رابط التطبيق: https://obidarifali9932-bot.github.io/turkish-with-obaid/
+رابط التطبيق: https://turkish-obaid.netlify.app/
 
 ## تثبيت التطبيق على الأجهزة
 - **آيفون وآيباد (Safari):** افتح الرابط ← زر المشاركة ← «إضافة إلى الشاشة الرئيسية» ← «إضافة».

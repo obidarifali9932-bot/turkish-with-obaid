@@ -1442,7 +1442,7 @@ M.addEventListener('keydown',e=>{if(e.target.id==='trt'&&e.key==='Enter'&&!e.shi
 M.addEventListener('change',e=>{if(e.target.id==='trc'&&e.target.files&&e.target.files[0])doTr(e.target.files[0])});
 
 /* ---------- ثبّت التطبيق ---------- */
-const PUBU='https://obidarifali9932-bot.github.io/turkish-with-obaid/';
+const PUBU='https://turkish-obaid.netlify.app/';
 let BIP=null,INSD=null;
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();BIP=e;if(view==='install')vInstall()});
 addEventListener('appinstalled',()=>{BIP=null;if(view==='install')vInstall()});
